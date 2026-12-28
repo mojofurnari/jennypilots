@@ -1,0 +1,18 @@
+The song files go in this folder. They must be named:
+
+tiny-pieces.mp3
+dont-box-me-in.mp3
+down-to-the-letter.mp3
+the-sweet-and-the-sad.mp3
+gonna-wanna.mp3
+traffic-in-the-moonlight.mp3
+annalyne.mp3
+final-reel.mp3
+be-the-man.mp3
+love-on-the-line.mp3
+never-really-here.mp3
+most-every-of-my-smiles.mp3
+rue-the-day.mp3
+run-silent-run-deep.mp3
+i-wouldnt-change-a-thing.mp3
+for-every-moment.mp3
